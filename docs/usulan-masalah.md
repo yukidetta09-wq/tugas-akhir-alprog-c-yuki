@@ -1,23 +1,24 @@
-**#Usulan Masalah: Sistem Pengingat dan Pencatatan Cucian Piring/Piket Bersama Anak Kos**
+# Usulan Masalah: Sistem Pengingat dan Pencatatan Piket Kos
 
-**##1. Latar Belakang Masalah**
-* Tinggal di kos atau kontrakan bersama-sama sering kali menimbulkan konflik internal, terutama terkait pembagian tugas kebersihan sehari-hari seperti mencucipiring, membuang sampah, membersihkan kamar mandi, dan mengepel lantai.
-* Praktik yang selama ini berjalan biasanya hanya mengandalkan kesepakatan lisan atau koordinasi melalui grup pesan singkat (*chat group*).
-* Metode manual tersebut memiliki banyak kelemahan, di antaranya:
-  * Penghuni sering lupa giliran piket karena tidak ada pengingat otomatis.
-  * Muncul rasa ketidakadilan (kecemburuan sosial) karena sebagian penghuni merasa bekerja lebih sering dibandingkan yang lain.
-  * Tidak adanya catatan atau riwayat yang jelas mengenai siapa saja yang sudah atau belum melaksanakan kewajibannya pada minggu tersebut.
-* Akibat akumulasi masalah ini, lingkungan kos menjadi tidak sehat (tumpukan piring dan sampah menggunung) serta hubungan antar-penghuni menjadi renggang.
+## Konteks dan Pengguna
+Calon pengguna adalah para penghuni kos atau kontrakan yang tinggal bersama dan sering menghadapi kendala pembagian tugas kebersihan yang tidak adil atau terlupa.
 
+## Masalah dan Cara Saat Ini
+Jadwal piket harian (seperti cuci piring, buang sampah, dan bersih-bersih) sering kali hanya disepakati secara lisan atau lewat grup chat, sehingga banyak yang lupa giliran, terjadi salah paham, dan tidak ada catatan transparan mengenai siapa yang sudah atau belum piket.
 
-**##2. Rumusan Masalah**
-* Bagaimana merancang sebuah sistem aplikasi berbasis pemrograman yang dapat mengelola penjadwalan piket dan tugas kebersihan anak kos secara adil dan terstruktur?
-* Bagaimana cara memberikan pengingat otomatis kepada penghuni kos agar tidak ada jadwal piket yang terlewat?
-* Bagaimana sistem dapat mencatat status pengerjaan tugas serta merekap kontribusi setiap penghuni secara transparan?
+## Bukti Konteks
+Berdasarkan pengamatan dan wawancara dengan anak kos, sering dijumpai tumpukan piring kotor atau sampah meluap yang dibiarkan karena masing-masing penghuni saling mengandalkan atau lupa giliran piket.
 
+## Solusi
+Program berbasis terminal menggunakan bahasa C yang mencatat data penghuni, mengatur giliran piket otomatis, mencatat status pengerjaan tugas, serta menampilkan rekapitulasi keadilan dan daftar pelanggaran.
 
-**##3. Tujuan Pembuatan Sistem**
-* Membangun sistem yang mampu melakukan input data penghuni kos serta daftar jenis tugas piket secara terorganisir.
-* Menerapkan logika pemrograman untuk penjadwalan giliran piket secara otomatis dan bergantian (rotasi).
-* Menyediakan fitur pencatatan status tugas (apakah sudah dikerjakan atau belum) serta rekapitulasi jumlah piket untuk memastikan keadilan bagi setiap penghuni.
-* Menyediakan daftar rekapitulasi bagi penghuni yang melewati atau mengabaikan jadwal piketnya.
+## Rencana Data
+Data disimpan dalam array of struct yang memuat informasi penghuni kos (nama, jumlah tugas selesai, jumlah tugas terlewat) serta data tugas piket (jenis pekerjaan, penanggung jawab, tanggal, dan status pengerjaan).
+
+## Sorting dan Searching
+- **Sorting:** Mengurutkan daftar penghuni berdasarkan jumlah tugas piket terbanyak yang sudah diselesaikan menggunakan algoritma Bubble Sort agar transparan siapa yang paling rajin.
+- **Searching:** Mencari riwayat tugas piket berdasarkan nama penghuni menggunakan Linear Search untuk melihat daftar tugas yang sudah atau belum dikerjakan oleh individu tertentu.
+
+## Batasan
+- Data penghuni dan jadwal tugas dibatasi maksimal untuk satu rumah/unit kos (misal: hingga 10–15 orang penghuni).
+- Tidak terhubung ke kalender eksternal, notifikasi otomatis sistem operasi, atau fitur pengingat pesan WhatsApp.

@@ -1,10 +1,11 @@
-#Rancangan Program
+# Rancangan Program
 
-##1. Flowchart
+## 1. Flowchart
 
 [Flowchart](https://drive.google.com/file/d/1GO19d2cyd1cpAbNxRaLNwTU7DPmylLja/view?usp=drive_link)
 
-##2. Rancangan Struct Data
+## 2. Rancangan Struct Data
+
 Struktur `TugasPiket` merepresentasikan satu data tugas piket di dalam sistem beserta informasi nama tugas, penanggung jawab, minggu ke berapa, dan status pengerjaan. Kumpulan data ini disimpan dalam array `TugasPiket daftarPiket[MAX_TUGAS]` dengan kapasitas maksimal `MAX_TUGAS` (20).
 
 Sedangkan data penghuni kos direpresentasikan melalui struktur `Penghuni` yang berisi nama penghuni, nomor kamar, rekap tugas selesai, dan jumlah jadwal terlewat. Kumpulan data penghuni ini disimpan dalam array `Penghuni daftarPenghuni[MAX_PENGHUNI]` dengan kapasitas maksimal `MAX_PENGHUNI` (20).
@@ -29,8 +30,7 @@ typedef struct {
     char status[MAX_STATUS];        // "Selesai", "Belum", atau "Terlewat" 
 } TugasPiket;
 
-
-## 3. Daftar Fungsi
+## 3. Daftar Fungsi## 3. Daftar Fungsi
 
 Daftar fungsi dan prosedur utama yang dirancang untuk menjalankan alur sistem jadwal piket kos:
 

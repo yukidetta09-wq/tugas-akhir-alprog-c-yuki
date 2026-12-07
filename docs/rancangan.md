@@ -30,7 +30,7 @@ typedef struct {
     char status[MAX_STATUS];        // "Selesai", "Belum", atau "Terlewat" 
 } TugasPiket;
 
-## 3. Daftar Fungsi## 3. Daftar Fungsi
+## 3. Daftar Fungsi
 
 Daftar fungsi dan prosedur utama yang dirancang untuk menjalankan alur sistem jadwal piket kos:
 

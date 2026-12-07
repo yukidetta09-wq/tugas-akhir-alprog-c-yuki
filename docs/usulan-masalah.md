@@ -20,5 +20,5 @@ Data disimpan dalam array of struct yang memuat informasi penghuni kos (nama, ju
 - **Searching:** Mencari riwayat tugas piket berdasarkan nama penghuni menggunakan Linear Search untuk melihat daftar tugas yang sudah atau belum dikerjakan oleh individu tertentu.
 
 ## Batasan
-- Data penghuni dan jadwal tugas dibatasi maksimal untuk satu rumah/unit kos (misal: hingga 10–15 orang penghuni).
+- Data penghuni dan jadwal tugas dibatasi maksimal untuk satu rumah/unit kos (misal: hingga 15–20 orang penghuni).
 - Tidak terhubung ke kalender eksternal, notifikasi otomatis sistem operasi, atau fitur pengingat pesan WhatsApp.

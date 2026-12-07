@@ -29,6 +29,7 @@ typedef struct {
     int mingguKe;                   // Untuk perhitungan rotasi otomatis 
     char status[MAX_STATUS];        // "Selesai", "Belum", atau "Terlewat" 
 } TugasPiket;
+'''
 
 ## 3. Daftar Fungsi
 

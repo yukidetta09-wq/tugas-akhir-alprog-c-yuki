@@ -54,6 +54,7 @@ typedef struct {
 
 '''
 ### Pembagian Fungsi
+
 | Nama Fungsi / Prosedur | Parameter | Tipe Kembalian | Deskripsi Tugas |
 | :--- | :--- | :--- | :--- |
 | `inputDataAwal` | `Penghuni daftarPenghuni[], int *jmlPenghuni, TugasPiket daftarPiket[], int *jmlTugas` | `void` | Meminta input nama penghuni, nomor kamar, serta daftar jenis tugas piket ke dalam array. |

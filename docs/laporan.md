@@ -62,7 +62,7 @@ typedef struct {
 | `tampilkanJadwal` | `TugasPiket daftarPiket[], int jmlTugas, int mingguKe` | `void` | Menampilkan daftar tugas piket yang aktif beserta nama penghuni yang bertugas dan statusnya. |
 | `catatStatusPiket` | `TugasPiket daftarPiket[], int jmlTugas, Penghuni daftarPenghuni[], int jmlPenghuni` | `void` | Mengubah status tugas menjadi "Selesai" atau "Terlewat", lalu memperbarui otomatis total rekap pada data penghuni terkait. |
 | `tampilkanRekap` | `Penghuni daftarPenghuni[], int jmlPenghuni` | `void` | Menampilkan tabel rekapitulasi jumlah piket yang sudah dikerjakan dan total pelanggaran/terlewat per penghuni. |
-| `urtkanRekapPiket` | `Penghuni daftarPenghuni[], int jmlPenghuni` | `void` | **(Sorting)** Mengurutkan daftar penghuni berdasarkan jumlah tugas piket terbanyak yang sudah diselesaikan menggunakan algoritma *Bubble Sort*. |
+| `urutkanRekapPiket` | `Penghuni daftarPenghuni[], int jmlPenghuni` | `void` | **(Sorting)** Mengurutkan daftar penghuni berdasarkan jumlah tugas piket terbanyak yang sudah diselesaikan menggunakan algoritma *Bubble Sort*. |
 | `cariRiwayatPenghuni` | `Penghuni daftarPenghuni[], int jmlPenghuni, char namaCari[]` | `void` | **(Searching)** Mencari dan menampilkan riwayat daftar tugas piket berdasarkan nama penghuni tertentu menggunakan algoritma *Linear Search*. |
-| `cariIndexPenghuni` | `Penghuni daftarPenghuni[], int jmlPenghuni, char namaCari[]` | `int` | Fungsi pembantu (*helper*) untuk mencari posisi indeks penghuni berdasarkan nama menggunakan *Linear Search* agar update rekap lebih akurat. |
+| `cariIndexPenghuni` | `Penghuni daftarPenghuni[], int jmlPenghuni, char namaCari[]` | `int` | Fungsi pembantu (*helper*) untuk mencari posisi indeks penghuni berdasarkan nama menggunakan *Linear Search* agar update rekap lebih akurat. Mengembalikan -1 jika nama tidak ditemukan. |
 

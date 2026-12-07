@@ -35,6 +35,7 @@ typedef struct {
 Daftar fungsi dan prosedur utama yang dirancang untuk menjalankan alur sistem jadwal piket kos:
 
 | Nama Fungsi / Prosedur | Parameter | Tipe Kembalian | Deskripsi Tugas |
+
 | :--- | :--- | :--- | :--- |
 | `inputDataAwal` | `Penghuni daftarPenghuni[], int *jmlPenghuni, TugasPiket daftarPiket[], int *jmlTugas` | `void` | Meminta input nama penghuni, nomor kamar, serta daftar jenis tugas piket ke dalam array. |
 | `hitungRotasiJadwal` | `Penghuni daftarPenghuni[], int jmlPenghuni, TugasPiket daftarPiket[], int jmlTugas, int mingguKe` | `void` | Menentukan penanggung jawab setiap tugas secara otomatis berdasarkan minggu berjalan menggunakan operasi modulo. |

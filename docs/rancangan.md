@@ -30,7 +30,7 @@ typedef struct {
 } TugasPiket;
 
 
-## 3. Daftar Fugsi
+## 3. Daftar Fungsi
 
 Daftar fungsi dan prosedur utama yang dirancang untuk menjalankan alur sistem jadwal piket kos:
 
@@ -41,6 +41,6 @@ Daftar fungsi dan prosedur utama yang dirancang untuk menjalankan alur sistem ja
 | `tampilkanJadwal` | `TugasPiket daftarPiket[], int jmlTugas, int mingguKe` | `void` | Menampilkan daftar tugas piket yang aktif beserta nama penghuni yang bertugas dan statusnya. |
 | `catatStatusPiket` | `TugasPiket daftarPiket[], int jmlTugas, Penghuni daftarPenghuni[], int jmlPenghuni` | `void` | Mengubah status tugas menjadi "Selesai" atau "Terlewat", lalu memperbarui otomatis total rekap pada data penghuni terkait. |
 | `tampilkanRekap` | `Penghuni daftarPenghuni[], int jmlPenghuni` | `void` | Menampilkan tabel rekapitulasi jumlah piket yang sudah dikerjakan dan total pelanggaran/terlewat per penghuni. |
-| `urutkanRekapPiket` | `Penghuni daftarPenghuni[], int jmlPenghuni` | `void` | **(Sorting)** Mengurutkan daftar penghuni berdasarkan jumlah tugas piket terbanyak yang sudah diselesaikan menggunakan algoritma *Bubble Sort* agar transparan siapa yang paling rajin. |
-| `cariRiwayatPenghuni` | `TugasPiket daftarPiket[], int jmlTugas, char namaCari[]` | `void` | **(Searching)** Mencari dan menampilkan riwayat daftar tugas piket (yang sudah maupun belum dikerjakan) berdasarkan nama penghuni tertentu menggunakan algoritma *Linear Search*. |
+| `urtkanRekapPiket` | `Penghuni daftarPenghuni[], int jmlPenghuni` | `void` | **(Sorting)** Mengurutkan daftar penghuni berdasarkan jumlah tugas piket terbanyak yang sudah diselesaikan menggunakan algoritma *Bubble Sort*. |
+| `cariRiwayatPenghuni` | `Penghuni daftarPenghuni[], int jmlPenghuni, char namaCari[]` | `void` | **(Searching)** Mencari dan menampilkan riwayat daftar tugas piket berdasarkan nama penghuni tertentu menggunakan algoritma *Linear Search*. |
 | `cariIndexPenghuni` | `Penghuni daftarPenghuni[], int jmlPenghuni, char namaCari[]` | `int` | Fungsi pembantu (*helper*) untuk mencari posisi indeks penghuni berdasarkan nama menggunakan *Linear Search* agar update rekap lebih akurat. |

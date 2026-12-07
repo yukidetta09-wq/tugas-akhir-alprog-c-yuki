@@ -1,6 +1,6 @@
-## Pengujian
+# Pengujian
 
-### 1. Tabel Kasus Uji
+## 1. Tabel Kasus Uji
 
 | No. | Skenario / Input | Hasil Diharapkan | Hasil Aktual | Status | Catatan |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -9,3 +9,6 @@
 | 3 | *Fitur rotasi/penjadwalan otomatis*: Pilih menu 3 (Jadwal Giliran Otomatis) untuk menguji rotasi penghuni berdasarkan urutan. | Sistem menampilkan giliran piket secara berurutan dan bergantian sesuai daftar penghuni. | Menampilkan Jadwal Piket Hari Ini: Budi (Cuci Piring) - Giliran berikutnya: Ani. | Berhasil | Logika perulangan atau modulus berjalan sesuai perhitungan rotasi. |
 | 4 | *Pencatatan status tugas*: Pilih menu 4 (Ubah Status), masukkan nomor urut piket, lalu ubah status menjadi "Sudah Dikerjakan". | Status tugas berhasil diperbarui dan terekam dalam sistem rekap. | Menampilkan Status tugas berhasil diperbarui menjadi: Sudah Dikerjakan! | Berhasil | Status berubah dari belum menjadi sudah dikerjakan. |
 | 5 | *Rekap keadilan piket*: Pilih menu 5 (Rekapitulasi), menghitung total piket yang sudah dikerjakan per penghuni. | Menampilkan jumlah total piket yang telah diselesaikan oleh masing-masing penghuni secara adil. | Menampilkan Rekap Piket: Budi = 3 tugas selesai, Ani = 2 tugas selesai. | Berhasil | Perhitungan akumulasi menggunakan fungsi atau perulangan terakumulasi. |
+| 6 | *Fitur Searching (Data Valid)*: Masukkan nama "Ani" pada fitur pencarian data penghuni. | Sistem menemukan data "Ani" dan menampilkan detail tugas serta statusnya. | Menampilkan informasi lengkap data penghuni bernama "Ani". | Berhasil | Algoritma pencarian berhasil mencocokkan string nama dengan data di dalam struktur/vektor. |
+| 7 | *Fitur Searching (Data Tidak Valid)*: Masukkan nama "Joko" yang tidak terdaftar. | Sistem menampilkan pesan bahwa data tidak ditemukan. | Menampilkan pesan Data dengan nama "Joko" tidak ditemukan. | Berhasil | Mencegah program *error* saat data yang dicari nihil. |
+| 8 | *Fitur Sorting (Pengurutan Rekap)*: Jalankan fungsi pengurutan berdasarkan total piket terbanyak ke tersedikit. | Data tersusun secara *descending* (Ani: 5, Budi: 3, Siti: 2). | Menampilkan daftar urutan dari Ani (5), Budi (3), hingga Siti (2). | Berhasil | Fungsi `sort` berjalan dengan baik mengatur prioritas rekap keadilan. |

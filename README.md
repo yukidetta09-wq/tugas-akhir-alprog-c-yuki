@@ -36,7 +36,7 @@ Aplikasi ini ditujukan bagi anak kos atau penghuni kontrakan bersama serta ketua
 ├── src/
 │   └── main.c
 └── README.md
-'''
+```
 #### Pemetaan Lokasi
 
 Seluruh kode program berada pada berkas `src/main.c` dengan pembagian blok/fungsi sebagai berikut:

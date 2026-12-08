@@ -23,6 +23,7 @@ Aplikasi ini ditujukan bagi anak kos atau penghuni kontrakan bersama serta ketua
 
 **Struktur Folder Repositori**
 
+```
 ├── docs/
 │   ├── image/
 │   │   └── image.png
